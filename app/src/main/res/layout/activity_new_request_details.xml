@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Back Icon -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="start|center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/backButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/back"
+            android:padding="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:tint="@color/Blue"
+            android:contentDescription="Back"
+            android:onClick="onBackButtonClick" />
+
+        <TextView
+            android:id="@+id/memberHeadingTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Profaili ya mwanachama"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:layout_margin="4dp">
+
+        <TableRow>
+            <TextView
+                android:id="@+id/textViewUserName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="User Name"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+        </TableRow>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp" />
+
+        <TableRow>
+            <TextView
+                android:id="@+id/textViewFirstName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jina la Kwanza"
+                android:textSize="14sp"/>
+        </TableRow>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp" />
+
+        <TableRow>
+            <TextView
+                android:id="@+id/textViewLastName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Last Name"
+                android:textSize="14sp"/>
+        </TableRow>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp" />
+
+        <TableRow>
+            <TextView
+                android:id="@+id/textViewGender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gender"
+                android:textSize="14sp"/>
+
+        </TableRow>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp" />
+
+        <TableRow>
+            <TextView
+                android:id="@+id/textViewNidaId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="NIDA ID"
+                android:textSize="14sp"/>
+        </TableRow>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp" />
+
+        <TableRow>
+            <TextView
+                android:id="@+id/textViewPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phone"
+                android:textSize="14sp"/>
+        </TableRow>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp" />
+
+        <TableRow>
+            <TextView
+                android:id="@+id/textViewRole"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Role"
+                android:textSize="14sp"/>
+        </TableRow>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp" />
+
+        <TableRow>
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/buttonApprove"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/button_success"
+                android:text="Idhinisha"/>
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="wrap_content" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/buttonDisapprove"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/button_danger"
+                android:text="Batilisha"/>
+
+        </TableRow>
+    </TableLayout>
+</LinearLayout>

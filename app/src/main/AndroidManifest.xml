@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/mchezo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/mchezo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Account"
+        tools:targetApi="31">
+
+        <!-- Change the launcher activity to LoginActivity -->
+        <activity
+            android:name=".LoginActivity"
+            android:label="@string/Mchezo"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+
+        <!-- Other activities remain the same -->
+        <activity android:name=".MainActivity"/>
+        <activity android:name=".AboutActivity" />
+        <activity android:name=".AboutActivityAdmin" />
+        <activity android:name=".GroupDetailsActivity" />
+        <activity android:name=".OtherGroupsActivity" />
+        <activity android:name=".OtherGroupsActivityAdmin" />
+        <activity android:name=".UserDetailsActivity"/>
+        <activity android:name=".UserDetailsActivityUser"/>
+        <activity android:name=".NewUserDetailsActivity"/>
+        <activity android:name=".ViewProfileAdminActivity" />
+        <activity android:name=".RoleSelectionActivity"/>
+        <activity android:name=".HomePageActivity"/>
+        <activity android:name=".HomeAdminPageActivity"/>
+        <activity android:name=".CompleteActivityAdmin"/>
+        <activity android:name=".CompleteProfileUser"/>
+        <activity android:name=".ViewProfileActivity"/>
+        <activity android:name=".EditProfileDialogFragment"/>
+        <activity android:name=".EditProfileDialogFragmentAdmin"/>
+        <activity android:name=".DepositActivity"/>
+        <activity android:name=".DepositHistoryActivity"/>
+        <activity android:name=".MemberActivity"/>
+        <activity android:name=".MemberActivityUser"/>
+        <activity android:name=".NewRequest"/>
+        <activity android:name=".SetMchezoActivity"/>
+        <activity android:name=".ViewMchezoActivity"/>
+        <activity android:name=".ViewMchezoActivityUser"/>
+        <activity android:name=".MchezoDetailsActivity"/>
+        <activity android:name=".MchezoDetailsActivityUser"/>
+        <activity android:name=".GameProgressActivity"/>
+        <activity android:name=".MchezoProgressActivity"/>
+        <activity android:name=".Register"/>
+        <activity android:name=".NewMemberActivity"/>
+        <activity android:name=".NewRequestDetails"/>
+        <activity android:name=".SwitchGroupActivity"/>
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-6184413629221354~8036750261"/>
+    </application>
+
+</manifest>

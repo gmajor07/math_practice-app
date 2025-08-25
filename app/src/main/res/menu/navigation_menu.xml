@@ -1,0 +1,82 @@
+<!-- res/menu/navigation_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Add space between items -->
+    <item
+        android:title=""
+        android:enabled="false"
+        android:icon="@null"/>
+
+    <item
+        android:id="@+id/nav_complete_profile"
+        android:icon="@drawable/ic_profile"
+        app:iconTint="@color/menu_item_color"
+        android:title="@string/profile"
+        android:padding="8dp"
+        android:fontFamily="@font/my_custom_font"
+        android:textColor="@color/colorPrimary"/>
+
+    <item
+        android:id="@+id/nav_deposit"
+        android:icon="@drawable/ic_deposit"
+        app:iconTint="@color/menu_item_color"
+        android:title="@string/deposit"
+        android:padding="8dp"
+        android:fontFamily="@font/my_custom_font"
+        android:textColor="@color/colorPrimary"/>
+
+    <item
+        android:id="@+id/nav_view_deposit_history"
+        android:icon="@drawable/ic_history"
+        app:iconTint="@color/menu_item_color"
+        android:title="@string/view_deposit_history"
+        android:padding="8dp"
+        android:fontFamily="@font/my_custom_font"
+        android:textColor="@color/colorPrimary"/>
+
+    <item
+        android:id="@+id/nav_view_member"
+        android:icon="@drawable/member"
+        app:iconTint="@color/menu_item_color"
+        android:title="@string/view_member"
+        android:padding="8dp"
+        android:fontFamily="@font/my_custom_font"
+        android:textColor="@color/colorPrimary"/>
+
+    <item
+        android:id="@+id/nav_view_new_member"
+        android:icon="@drawable/ic_new_member"
+        app:iconTint="@color/menu_item_color"
+        android:title="@string/view_new_member"
+        android:padding="8dp"
+        android:fontFamily="@font/my_custom_font"
+        android:textColor="@color/colorPrimary"/>
+
+    <item
+        android:id="@+id/nav_set_mchezo"
+        android:icon="@drawable/ic_settings"
+        app:iconTint="@color/menu_item_color"
+        android:title="@string/set_mchezo"
+        android:padding="8dp"
+        android:fontFamily="@font/my_custom_font"
+        android:textColor="@color/colorPrimary"/>
+    <item
+        android:id="@+id/nav_switch_group"
+        android:icon="@drawable/ic_switch_group"
+        app:iconTint="@color/menu_item_color"
+        android:title="Switch Group"
+        android:padding="8dp"
+        android:fontFamily="@font/my_custom_font"
+        android:textColor="@color/colorPrimary"/>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/logout"
+        app:iconTint="@color/red"
+        android:title="@string/logout"
+        android:padding="8dp"
+        android:fontFamily="@font/my_custom_font"
+        android:textColor="@color/red"/>
+
+</menu>

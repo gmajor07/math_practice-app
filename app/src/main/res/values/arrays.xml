@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="duration_options">
+        <item>Chagua Muda</item>
+        <item>Siku</item>
+        <item>Wiki</item>
+        <item>Miezi</item>
+    </string-array>
+</resources>
+
+
+

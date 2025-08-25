@@ -1,0 +1,50 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/textViewChooseReleaseMode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp"
+        android:text="Choose Release Mode"
+        android:textSize="20sp"
+        android:textColor="@color/black"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="80dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp">
+
+        <Button
+            android:id="@+id/buttonAlphabetical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alphabetically"
+            android:background="@drawable/button_primary"
+            android:textColor="@color/white"/>
+
+        <Button
+            android:id="@+id/buttonReverseAlphabetical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reverse Alphabetically"
+            android:background="@drawable/button_primary"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/buttonRotating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rotating Order"
+            android:background="@drawable/button_primary"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</RelativeLayout>

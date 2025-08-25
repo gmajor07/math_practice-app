@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "713770178074",
+    "project_id": "mchezo-93d95",
+    "storage_bucket": "mchezo-93d95.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713770178074:android:6a5ea7429e1d24ef6223a3",
+        "android_client_info": {
+          "package_name": "com.mchezo.account"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8jkZF6YKGM0svvJfEpn5PruJPwxZTwts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">Mchezo</string>
+    <string name="email_hint">Ingiza barua pepe</string>
+    <string name="password_hint">Ingiza nenosiri</string>
+    <string name="register_button_text">JISAJILI</string>
+    <string name="email">Barua Pepe</string>
+    <string name="password">Nenosiri</string>
+    <string name="login">Ingia</string>
+    <string name="login_activity_label">lebuli_ya_ingia</string>
+    <string name="register">Jisajili</string>
+    <string name="enter_your_password">Ingiza nenosiri lako</string>
+    <string name="enter_your_email">Ingiza barua pepe yako</string>
+    <string name="already_have_an_account_login">Tayari una akaunti? Ingia</string>
+    <string name="welcome_user">Karibu Mtumiaji!</string>
+    <string name="last_name">Jina la Mwisho</string>
+    <string name="save">Hifadhi</string>
+    <string name="first_name">Jina la Kwanza</string>
+    <string name="nida_id">NIDA ID</string>
+    <string name="phoneNumber">Nambari ya Simu</string>
+    <string name="username">Jina la Mtumiaji</string>
+    <string name="my_profile">Profaili Yangu</string>
+    <string name="profile_details">Maelezo ya Profaili</string>
+    <string name="emailAddress">Barua Pepe:</string>
+    <string name="login_page">INGIA</string>
+    <string name="mchezo_app">M C H E Z O - APP</string>
+    <string name="register_page">JISAJILI</string>
+    <string name="my_deposit_history">Historia ya Kuweka Pesa</string>
+    <string name="don_t_have_an_account_register_here">Huna akaunti? Jisajili hapa</string>
+    <string name="view_deposit_history">Historia ya Kuweka Pesa</string>
+    <string name="make_deposit">Weka Pesa</string>
+    <string name="view_profile">Tazama Profaili</string>
+    <string name="total_deposit_amount">Jumla ya pesa: %s Tsh</string>
+    <string name="no_deposit_history_found">Hakuna historia ya kuweka pesa iliyopatikana.</string>
+    <string name="my_deposits_history">Historia ya Kuweka Pesa Zangu</string>
+    <string name="total_deposit_interest">Jumla ya Pesa: %s Tsh\nJumla ya Riba: %s Tsh</string>
+    <string name="interest">Riba: %s Tsh:</string>
+    <string name="profile">Profaili</string>
+    <string name="deposit">Kuweka Pesa</string>
+    <string name="Mchezo">Mchezo</string>
+    <string name="set_mchezo">Weka Mchezo</string>
+    <string name="forgotPassword">Umesahau nenosiri?</string>
+    <string name="or">---------------- Sina Account ---------------</string>
+    <string name="register_">Jisajili</string>
+    <string name="by_click_register_you_aggree_with_our_terms_and_conditions">Kwa kubonyeza kusajili unakubaliana na masharti na hali zetu</string>
+    <string name="complete_profile">Kamilisha Profaili</string>
+    <string name="complete_profile_admin">Kamilisha Profaili Msimamizi wa Kikundi (Kijumbe)</string>
+    <string name="edit_profile">Editi Profaili</string>
+    <string name="view_member">Tazama Mwanachama</string>
+    <string name="select_group">Chagua Kikundi</string>
+    <string name="select_the_group">Chagua kikundi</string>
+    <string name="select_gender">Chagua jinsia</string>
+    <string name="select_group_">Chagua Kikundi</string>
+    <string name="view_new_member">Mwanachama Mpya</string>
+    <string-array name="payment_methods">
+        <item>Tigo Pesa</item>
+        <item>M-Pesa</item>
+        <item>Airtel Money</item>
+        <item>Halotel</item>
+    </string-array>
+    <string name="firstname">Jina la Kwanza: %s</string>
+    <string name="gender">Jinsia</string>
+    <string name="nidaid">NIDA ID</string>
+    <string name="phone">Simu</string>
+    <string name="role">Wajibu</string>
+    <string name="release_cash">Achilia Fedha</string>
+    <string name="remove">Ondoa</string>
+    <string name="navigation_drawer_open">Fungua droo ya urambazaji</string>
+    <string name="navigation_drawer_close">Funga droo ya urambazaji</string>
+    <string name="group_name">Jina la Kikundi</string>
+    <string name="menu_item">Kipengele cha Menyu</string>
+    <string name="s_n">n/n</string>
+    <string name="profile_image">picha ya mtumiaji</string>
+    <string name="logout">Toka</string>
+    <string name="back_home">kurudi nyumbani</string>
+    <string name="menu_home">Nyumbani</string>
+    <string name="menu_deposit">Kuweka Pesa</string>
+    <string name="menu_mchezo">Mchezo</string>
+    <string name="about">Kuhusu</string>
+    <string name="other_groups">Makundi Mengine</string>
+    <string name="about_us">Kuhusu Sisi</string>
+    <string name="view_mchezo">Tazama Mchezo</string>
+    <string name="deactivate_account">Funga Akaunti</string>
+
+    <string name="about_description">Mchezo ni programu ya kuchangisha na kuweka akiba iliyoundwa kwa ajili ya makundi ya watu ambao wanataka kukusanya pesa pamoja kila baada ya muda na kuzigawa kwa mwanachama mmoja kwa wakati. Hii ni kwa ajili ya klabu za kijamii, mashirika ya jamii, au makundi mengine na malengo ya kifedha ya pamoja. Mchezo App inarahisisha mchakato wa kukusanya michango na kusambaza fedha kwa usawa.</string>
+    <string name="about_benefits">- Fursa Sawa: Inahakikisha kila mwanachama anapata mgao wake wa michango kwa wakati.\n- Rahisi Kutumia: Inasaidia usimamizi wa fedha za kikundi kwa kutumia huduma za kiotomatiki.\n- Ujenzi wa Jumuiya: Inakuza imani na ushirikiano kati ya wanachama kuelekea malengo ya pamoja ya kifedha.</string>
+    <string name="about_contact_info">Kwa maelezo zaidi au kuanza kutumia Mchezo kwa kundi lako, wasiliana na Light Years Technology kupitia:\n- Simu: 0678733827\n- Barua pepe: gkyando5@gmail.com</string>
+    <string name="about_mchezo_app">Kuhusu Mchezo App</string>
+    <string name="no">Hapana</string>
+    <string name="yes">Ndio</string>
+    <string name="are_you_sure_you_want_to_deactivate_your_account">Je, uko tayari kufunga akaunti yako?</string>
+    <string name="weka_pesa">Weka Pesa</string>
+    <string name="namba_ya_kuweka">Namba ya kuweka:</string>
+    <string name="jina_la_kikundi">Jina la kikundi</string>
+    <string name="vikundi_vingine">Vikundi Vingine</string>
+    <string name="msimamizi">Msimamizi</string>
+    <string name="au">Au</string>
+    <string name="mwanachama">Mwanachama</string>
+    <string name="tunahitaji_kukamilisha_n_wasifu_wako_kwanza">Tunahitaji kukamilisha \n wasifu wako kwanza</string>
+    <string name="je_wewe_ni">Je, wewe ni</string>
+    <string name="profile_ya_mwanachama">Profile ya Mwanachama</string>
+    <string name="user_name">User Name</string>
+    <string name="jina_la_kwanza">Jina la kwanza</string>
+    <string name="jina_la_mwisho">Jina la mwisho</string>
+    <string name="jinsia">Jinsia</string>
+    <string name="namba">Namba</string>
+    <string name="wajibu">Wajibu</string>
+
+    <string name="text_amount">Kiasi kwa kila mwanachama: %1$.2f Tsh/=</string>
+    <string name="text_period">Muda kwa siku: %1$d</string>
+    <string name="text_expected_amount">Kiasi tarajiwa kupokea kwa kila mwanachama: %1$.2f Tsh/=</string>
+    <string name="text_release">Release: %1$s</string>
+    <string name="text_auto">Auto: %1$s</string>
+    <string name="text_created_date">Tarehe ya kuunda: %1$s</string>
+    <string name="text_end_date">Siku tarajiwa mchezo kuisha: %1$s</string>
+
+
+
+        <string name="user_names">%1$s</string>
+        <string name="first_names">Jina la kwanza: %1$s</string>
+        <string name="last_names">Jina la mwisho: %1$s</string>
+        <string name="genders">Jinsia: %1$s</string>
+        <string name="nida_ids">NIDA ID: %1$s</string>
+        <string name="phones">Namba ya simu: %1$s</string>
+        <string name="roles">Wajibu: %1$s</string>
+
+
+
+
+</resources>
+
+

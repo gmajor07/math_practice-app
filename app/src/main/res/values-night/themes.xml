@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for dark mode -->
+    <style name="Base.Theme.Account" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <item name="colorPrimary">@color/colorPrimaryDark</item>
+        <item name="colorPrimaryDark">@color/darkGray</item>
+        <item name="colorAccent">@color/whitePurple</item>
+        <item name="colorPrimaryVariant">@color/white</item>
+        <item name="android:statusBarColor">#17202a</item>
+        <item name="android:windowBackground">@color/darkGray</item>
+        <!-- No need for android:windowLightStatusBar here since light icons are default on dark status bar -->
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="Theme.Account" parent="Base.Theme.Account" />
+</resources>
